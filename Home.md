@@ -7,5 +7,3 @@ Welcome to the RT-Thread_V3.0.3_demo wiki!
 图形界面：STemWin V5.40
 
 最终效果：视频网址：https://v.youku.com/v_show/id_XMzkxOTY5MTc4MA==.html?spm=a2hzp.8244740.0.0
-
-最终效果：视频网址：https://v.youku.com/v_show/id_XMzkxOTY5MTc4MA==.html?spm=a2hzp.8244740.0.0
